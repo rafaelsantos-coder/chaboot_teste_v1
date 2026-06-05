@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: sulnet-botdesk-wamd-test
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: false
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: USE_MOCK
+        value: "true"
+      - key: EVOLUTION_BASE_URL
+        value: "https://sua-evolution-api.onrender.com"
+      - key: EVOLUTION_API_KEY
+        sync: false
+      - key: PUBLIC_WEBHOOK_URL
+        value: ""
+      - key: DATA_FILE
+        value: "./data/database.json"
