@@ -1,3 +1,6 @@
+https://chatv2-claude-production.up.railway.app/
+
+
 # Sulnet BotDesk Pro v16 Render
 
 Pacote preparado para rodar no Render como Web Service Node.js.
